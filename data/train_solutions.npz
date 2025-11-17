@@ -1,0 +1,5 @@
+import numpy as np
+
+np.savez("data/train_solutions.npz", x=x, y=y, u=u_train)
+np.savez("data/val_solutions.npz",   x=x, y=y, u=u_val)
+
